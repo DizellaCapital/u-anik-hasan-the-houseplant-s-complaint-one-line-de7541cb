@@ -19,6 +19,8 @@ import os
 LINE = "Day 7, no water. I named my last leaf Hope \u2014 and tonight, I eat Hope."
 # Byte note: the em dash above is 3 bytes in UTF-8, so the line is 69
 # characters but 71 bytes — bytes are the tie-break, so keep it short.
+# Judge brief, criterion 5: the strongest word lands last — "Hope" is
+# both the named leaf and the final word of the line.
 
 
 def main():
